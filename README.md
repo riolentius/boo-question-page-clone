@@ -38,3 +38,38 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+
+## Time Spent
+
+- Start : 4 January 2026, 10:29:00 GMT + 7
+- End : 4 January 2026, 13:24.00 GMT + 7
+- Total : 3 Hours 55 Min
+
+## What I completed
+
+- Initiate Next.js project using Pages Router
+- Tailwind CSS for styling and layout
+- Layout for top navigation and left side bar
+- Create the main content area
+- Create Questions of the day headers with meta data and CTA button
+- Comment list component that reusable
+- Optional media support in comment where it will render the image if the image url is provided
+- Sorting Function, where Best is sorted by upvotes and New is sorted by createdAt
+- Sidebar Filtering based on Universes and Tags
+- Make the pages is responsive for mobile device
+- Seperate between components and data (inside the `pages/api/mock.ts` for the data)
+
+All the data is mocked locally, and no backend or api integration implemented.
+
+## What I Skipped
+
+- Sign - in Flow
+- Posting comment, replies or upvotes in UI
+- Pagination or infinite scrolling
+- Persist state for filter or sort
+
+## What I would improve
+
+- Add loading skeleton and empty states
+- Add toggle sidebar for mobile view
+- Persist sort and filtering
